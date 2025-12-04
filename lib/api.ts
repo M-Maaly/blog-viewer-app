@@ -1,7 +1,8 @@
 import { Post, User, EnhancedPost } from '@/types/blog';
 import { enhancePost, enhancePosts } from './post-enhancer';
 
-const API_BASE_URL = 'https://jsonplaceholder.typicode.com';
+// const API_BASE_URL = 'https://jsonplaceholder.typicode.com';
+const API_BASE_URL = 'https://jsonplaceholder.org';
 
 export async function fetchPosts(): Promise<EnhancedPost[]> {
   try {

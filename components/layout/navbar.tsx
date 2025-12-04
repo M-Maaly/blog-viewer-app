@@ -8,6 +8,7 @@ import { useState, useEffect } from "react";
 
 export function Navbar() {
   const { theme, setTheme } = useTheme();
+  const [active, setActive] = useState("Blog");
   const [mounted, setMounted] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -20,10 +21,14 @@ export function Navbar() {
   };
 
   const navItems = [
-    { name: "Blog", href: "/", active: true },
-    { name: "Projects", href: "#" },
-    { name: "About", href: "#" },
-    { name: "Newsletter", href: "#" },
+    { name: "Blog", href: "/", active: active === "Blog" },
+    { name: "Projects", href: "/projects", active: active === "Projects" },
+    { name: "About", href: "/about", active: active === "About" },
+    {
+      name: "Newsletter",
+      href: "/newsletter",
+      active: active === "Newsletter",
+    },
   ];
 
   return (
@@ -47,6 +52,7 @@ export function Navbar() {
                   className={`text-base font-medium transition-colors hover:text-primary ${
                     item.active ? "text-foreground" : "text-muted-foreground"
                   }`}
+                  onClick={() => setActive(item.name)}
                 >
                   {item.name}
                 </Link>

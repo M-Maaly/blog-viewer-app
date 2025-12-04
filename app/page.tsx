@@ -145,7 +145,7 @@ export default function HomePage() {
     <div className="min-h-screen min-w-full bg-background">
       <section className="py-8 lg:py-8 border-b border-border/40">
         <div className="container mx-auto px-4 border-y border-black dark:border-white">
-          <h1 className="mx-auto text-center text-5xl lg:text-[13rem] font-black text-foreground leading-tight tracking-widest">
+          <h1 className="mx-auto text-center text-5xl lg:text-[6rem] font-black text-foreground leading-tight tracking-widest">
             THE BLOG
           </h1>
         </div>
